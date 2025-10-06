@@ -1,0 +1,127 @@
+.card {
+    background-color: $white;
+    border-radius: 12px;
+    overflow: visible;
+    box-shadow: $shadow;
+    position: relative;
+    &__image-wrapper {
+        position: relative;
+        width: 100%;
+        height: 188px;
+        overflow: hidden;
+    }
+    &__image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px 12px 0 0;
+    }
+    &__badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background-color: $color-orange-FF8F50;
+        color: $color-purple-622F60;
+        padding: 4px 12px;
+        border-radius: 40px;
+        font-size: 12px;
+        line-height: 16px;
+        font-weight: 800;
+        z-index: 1;
+        &--special {
+            background-color: #E74C3C;
+        }
+    }
+    &__content {
+        padding: 16px 16px 0;
+    }
+    &__title {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 18px;
+        color: $color-purple-622F60;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-bottom: 8px;
+        span {
+            font-family: "Syne", sans-serif;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 18px;
+            color: $color-gray-342E34;
+        }
+    }
+    &__location {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 22px;
+        margin-bottom: 28px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    &__footer {
+        @include flex-between;
+        align-items: flex-end;
+        gap: 1rem;
+        background-color: #FBF6F4;
+        padding-top: 8px;
+        padding: 8px 8px 16px;
+        border-radius: 0 0 12px 12px;
+    }
+    &__price-wrapper {
+        position: relative;
+        flex: 1;
+        width: 100%;
+    }
+    &__price-desde {
+        flex-direction: column;
+    }
+    &__price-label {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 16px;
+        color: $color-gray-342E34;
+    }
+    &__price {
+        font-weight: 700;
+        font-size: 22px;
+        line-height: 24px;
+        color: $color-gray-342E34;
+    }
+    &__breakdown-link {
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 16px;
+        text-decoration: underline;
+        color: $color-purple-622F60;
+        font-size: 0.85rem;
+        cursor: pointer;
+        display: inline-block;
+        text-decoration: underline;
+        border: 0;
+        background-color: transparent;
+    }
+    &__btn {
+        background-color: $white;
+        color: $color-purple-622F60;
+        border: 1px solid $color-purple-622F60;
+        padding: 8px 16px;
+        border-radius: 208px;
+        height: 40px;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+        &:hover {
+            background-color: $color-purple-622F60;
+            color: $white;
+        }
+    }
+}

@@ -1,0 +1,65 @@
+.accordion {
+    --bs-accordion-border-color: #{$border-color};
+    --bs-accordion-btn-focus-box-shadow: none;
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-active-color: #{$text-dark};
+    --bs-accordion-btn-bg: transparent;
+    padding: 10px 0 24px;
+    .accordion-item {
+        border: none;
+        background-color: #FBF6F4;
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+    .accordion-button {
+        font-family: "Nunito", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 20px;
+        background-color: #FBF6F4;
+        gap: 10px;
+        color: $color-gray-342E34;
+        img {
+            &.ico-rest {
+                display: inline;
+            }
+            &.ico-press {
+                display: none;
+            }
+        }
+        &:not(.collapsed) {
+            color: $color-orange-B85C28;
+            background-color: transparent;
+            box-shadow: none;
+            img {
+                &.ico-rest {
+                    display: none;
+                }
+                &.ico-press {
+                    display: inline;
+                }
+            }
+            &::before {
+                background-image: url("../images/icons/arrow-orange-down.svg");
+            }
+            &::after {
+                background-image: url("../images/icons/arrow-orange-down.svg");
+            }
+        }
+        &:focus {
+            border-color: transparent;
+            box-shadow: none;
+        }
+        &::after {
+            background-image: url("../images/icons/arrow-right-gray.svg");
+            transform: none;
+            position: relative;
+            top: 5px;
+            background-size: auto;
+        }
+    }
+    .accordion-body {
+        padding: 0 0 0 40px;
+    }
+}

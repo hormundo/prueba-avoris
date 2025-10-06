@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba ÁVORIS</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/main.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="#">
+                    <span class="header__logo-icon"><img src="./assets/images/logo/header-logo.svg" alt="Logo waveless"></span>
+                </a>
+
+                <!-- Botón hamburguesa -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                <!-- Contenido del navbar -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <!-- Menú de navegación -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link header__nav-link active" href="#">
+                                <span><img src="./assets/images/icons/ico-aventura.svg" alt="Icono Aventura"></span> Aventura
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link header__nav-link" href="#">
+                                <span><img src="./assets/images/icons/ico-destinos.svg" alt="Icono Destinos"></span> Destinos
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link header__nav-link" href="#">
+                                <span><img src="./assets/images/icons/ico-alojamiento.svg" alt="Icono Alojamiento"></span> Alojamiento
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link header__nav-link" href="#">
+                                    Sobre nosotros
+                                </a>
+                        </li>
+                    </ul>
+
+                    <!-- Botón crear ruta -->
+                    <button class="btn btn-primary header__btn" type="button">
+                            Reserva
+                        </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Carousel Section -->
+    <section class="hero">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero__slide" style="background-image: url('assets/images/fondo.png');">
+                        <div class="hero__content">
+                            <h1 class="hero__title">Ruta por Australia</h1>
+                            <p class="hero__subtitle">Si te va la aventura, no te lo puedes perder</p>
+                            <button class="hero__btn">Más información</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="hero__slide" style="background-image: url('assets/images/fondo.png');">
+
+                        <div class="hero__content">
+                            <h1 class="hero__title">Ruta por Australia</h1>
+                            <p class="hero__subtitle">Si te va la aventura, no te lo puedes perder</p>
+                            <button class="hero__btn">Más información</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="hero__slide" style="background-image: url('assets/images/fondo.png');">
+
+                        <div class="hero__content">
+                            <h1 class="hero__title">Ruta por Australia</h1>
+                            <p class="hero__subtitle">Si te va la aventura, no te lo puedes perder</p>
+                            <button class="hero__btn">Más información</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controles del carousel -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <div class="content__header">
+            <h2 class="content__title">Vive tus propias aventuras</h2>
+            <p class="content__subtitle">Pon tus fotos, tus guías modernas y cuando mucho estés consultado</p>
+            <div class="filter-button">
+                <button class="content__link"><img src="./assets/images/icons/ico-filtro.svg">Ver filtros</button>
+            </div>
+
+        </div>
+        <div class="main__container">
+
+            <!-- Sidebar with Bootstrap Accordion -->
+            <aside class="sidebar">
+                <div class="sidebar__wrapper">
+                    <h3 class="sidebar__title">Filtrar mi búsqueda</h3>
+                    <button class="sidebar__close d-flex d-lg-none"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrrar"></button>
+                </div>
+
+                <hr>
+
+                <div class="accordion accordion-flush" id="sidebarAccordion">
+
+                    <!-- Destinos -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDestinos" aria-expanded="false" aria-controls="collapseDestinos" style="pointer-events: none;">
+                                    <img class="ico-rest" src="./assets/images/icons/ico-destinos.svg" alt="Icono Destinos"> Destinos 
+                                </button>
+                        </h2>
+                        <div id="collapseDestinos" class="accordion-collapse collapse">
+                            <div class="accordion-body">
+                                <div class="filter">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Aventura -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAventura" aria-expanded="true" aria-controls="collapseAventura">
+                                    <img class="ico-rest" src="./assets/images/icons/ico-aventura.svg" alt="Icono Aventura"> 
+                                    <img class="ico-press" src="./assets/images/icons/ico-aventura-orange.svg" alt="Icono Aventura">  
+                                    Aventura 
+                                </button>
+                        </h2>
+                        <div id="collapseAventura" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                <div class="filter">
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration1">
+                                        <label for="duration1" class="filter__label">
+                                                Quads
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum" 
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration2">
+                                        <label for="duration2" class="filter__label">
+                                                Parapente
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum" 
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration3">
+                                        <label for="duration3" class="filter__label">
+                                                Rafting
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum" 
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration4">
+                                        <label for="duration4" class="filter__label">
+                                                Explora
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum"  
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration5">
+                                        <label for="duration5" class="filter__label">
+                                                Paracaídas
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum"  
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration6">
+                                        <label for="duration6" class="filter__label">
+                                                Snowboard
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum" 
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+                                    <div class="filter__item">
+                                        <input type="checkbox" class="filter__checkbox" id="duration7">
+                                        <label for="duration7" class="filter__label">
+                                                Surf
+                                                <img src="./assets/images/icons/icon-info.svg" 
+                                                    data-bs-toggle="tooltip" 
+                                                    data-bs-placement="top" 
+                                                    title="Lorem ipsum" 
+                                                    class="custom-tooltip"
+                                                    alt="Icono Info">
+                                            </label>
+                                    </div>
+
+                                    <p class="filter__more">
+                                        Ver 21 más
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Alojamiento -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAlojamiento" aria-expanded="false" aria-controls="collapseAlojamiento" style="pointer-events: none;">
+                                    <img src="./assets/images/icons/ico-alojamiento.svg" alt="Icono Alojamiento"> Alojamiento 
+                                </button>
+                        </h2>
+                        <div id="collapseAlojamiento" class="accordion-collapse collapse">
+                            <div class="accordion-body">
+                                <div class="filter">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Precio -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePrecio" aria-expanded="false" aria-controls="collapsePrecio">
+                                <img class="ico-rest" src="./assets/images/icons/icon-label-purple.svg" alt="Icono Aventura"> 
+                                    <img class="ico-press" src="./assets/images/icons/icon-label-orange.svg" alt="Icono Aventura">  
+                                    Precio 
+                                </button>
+                        </h2>
+                        <div id="collapsePrecio" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                <div class="filter">
+                                    <input type="text" class="form-control" placeholder="Mínimo" name="precioMin">
+                                    <input type="text" class="form-control" placeholder="Máximo" name="precioMax">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Content Area -->
+            <section class="content">
+                <h3 class="content__title">Asia</h3>
+
+                <!-- Cards Grid -->
+                <div class="cards">
+
+                    <!-- Card 1 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-1.png" alt="Imagen Fondo 1" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown1">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown1">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown1')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-2.png" alt="Imagen Fondo 2" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown2">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown2">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown2')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-3.png" alt="Imagen Fondo 3" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown3">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown3">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown3')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="content__title">Asia</h3>
+
+                <!-- Cards Grid -->
+                <div class="cards">
+                    <!-- Card 4 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-1.png" alt="Imagen Fondo 1" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown4">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown4">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown4')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-2.png" alt="Imagen Fondo 2" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown5">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown5">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown5')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-3.png" alt="Imagen Fondo 3" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown6">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown6">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown6')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- Card 7 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-1.png" alt="Imagen Fondo 1" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown7">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown7">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown7')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 8 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-2.png" alt="Imagen Fondo 2" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown8">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown8">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown8')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 9 -->
+                    <article class="card">
+                        <div class="card__image-wrapper">
+                            <span class="card__badge">Quads</span>
+                            <img src="./assets/images/img-card-3.png" alt="Imagen Fondo 3" class="card__image">
+                        </div>
+                        <div class="card__content">
+                            <h3 class="card__title">Marruecos, África <span>9 días</span></h3>
+                            <p class="card__location">Descubre Bangkok con Iberojet</p>
+                        </div>
+                        <div class="card__footer">
+                            <div class="card__price-wrapper">
+                                <div class="card__price-info d-flex justify-content-between align-items-end">
+                                    <div class="card__price-desde d-flex">
+                                        <div>
+                                            <div class="card__price-label">Desde</div>
+                                            <span class="card__price">248,00 €</span>
+                                        </div>
+
+                                        <button class="card__breakdown-link" data-modal="breakdown9">Ver desglose <img src="./assets/images/icons/triangle-down-purple.svg"></button>
+                                    </div>
+
+                                    <button class="card__btn">Reservar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Tooltip -->
+                        <div class="breakdown-tooltip" id="breakdown9">
+                            <div class="breakdown-tooltip__header">
+                                <h3>Desglose de precios</h3>
+                                <button class="breakdown-tooltip__close" onclick="closeBreakdown(event, 'breakdown9')"><img src="./assets/images/icons/icon-close.svg" alt="Icono cerrar"></button>
+                            </div>
+
+                            <div class="breakdown">
+                                <div class="breakdown__destination">
+                                    <h6 class="breakdown__title">Marruecos, África <span>9 días</span></h6>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Precio antes de impuestos <span>9 días</span></span>
+                                    <span class="breakdown__value">1.124,00 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Impuesto</span>
+                                    <span class="breakdown__value">4,43 €</span>
+                                </div>
+
+                                <div class="breakdown__item">
+                                    <span class="breakdown__label">Lorem ipsum</span>
+                                    <span class="breakdown__value">150,42 €</span>
+                                </div>
+                            </div>
+
+                            <div class="breakdown__total">
+                                <span class="breakdown__total-label">Precio final</span>
+                                <span class="breakdown__total-value">2.455,00 €</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Agregar más tarjetas según sea necesario con IDs únicos -->
+                </div>
+
+            </section>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__logo">
+            <img src="./assets/images/logo/header-logo.svg" alt="Logo Footer">
+        </div>
+
+        <div class="footer__copy">
+            <p class="footer__text">@2024 Waveless - Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+.filter {
+    padding-right: 24px;
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 12px 16px;
+        cursor: pointer;
+        position: relative;
+        &:last-child {
+            margin-bottom: 0;
+        }
+        &--active {
+            background-color: lighten($primary-color, 40%);
+            color: $primary-color;
+            font-weight: 600;
+        }
+        &--sub {
+            padding-left: 2.5rem;
+            font-size: 0.9rem;
+        }
+    }
+    &__label {
+        font-family: "Nunito", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        color: $color-gray-342E34;
+        flex: 1;
+        margin-left: 10px;
+        cursor: pointer;
+        img {
+            position: relative;
+            bottom: 2px;
+            margin-left: 4px;
+        }
+    }
+    &__checkbox {
+        cursor: pointer;
+        accent-color: $color-orange-B85C28;
+        width: 18px;
+        height: 18px;
+        display: none;
+        &:checked {
+            +.filter__label {
+                font-weight: 700;
+                &:before {
+                    content: "";
+                    width: 18px;
+                    position: absolute;
+                    left: 0;
+                    top: 13px;
+                    height: 18px;
+                    border: 1px solid $color-purple-622F60;
+                    border-radius: 2px;
+                    background-color: $color-orange-FF8F50;
+                }
+                &:after {
+                    content: "";
+                    background-image: url(../images/icons/check-purple.svg);
+                    position: absolute;
+                    width: 12px;
+                    height: 10px;
+                    left: 4px;
+                    top: 16px;
+                }
+            }
+        }
+        +.filter__label {
+            &:before {
+                content: "";
+                width: 18px;
+                position: absolute;
+                left: 0;
+                top: 13px;
+                height: 18px;
+                border: 1px solid $color-purple-622F60;
+                border-radius: 2px;
+            }
+        }
+    }
+    &__more {
+        font-family: "Nunito", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        padding: 12px;
+        margin: 0;
+        text-decoration: underline;
+        color: $color-purple-622F60;
+    }
+    input {
+        background-image: url('../images/icons/icon-label-purple.svg');
+        background-repeat: no-repeat;
+        background-position: 10px center;
+        font-size: 14px;
+        height: 48px;
+        opacity: 1;
+        border-radius: 208px;
+        border: 1px solid $color-purple-622F60;
+        padding-right: 12px;
+        padding-left: 12px;
+        color: $color-purple-622F60;
+        margin-bottom: 10px;
+        padding-left: 40px;
+        &:last-child {
+            margin-bottom: 0;
+        }
+        &::placeholder {
+            font-family: "Nunito", sans-serif;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 20px;
+            letter-spacing: 0%;
+        }
+    }
+}

@@ -1,0 +1,73 @@
+.header {
+    background-color: $white;
+    box-shadow: $shadow;
+    position: fixed;
+    width: 100%;
+    max-width: 100vw;
+    top: 0;
+    z-index: 1001;
+    padding: 8px;
+    &__container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        @include flex-between;
+    }
+    &__logo {
+        @include flex-center;
+        gap: 0.5rem;
+        font-weight: 600;
+        font-size: 1.1rem;
+        color: $text-dark;
+    }
+    &__logo-icon {
+        font-size: 1.5rem;
+    }
+    &__nav {
+        display: flex;
+        gap: 2rem;
+    }
+    &__nav-link {
+        text-decoration: none;
+        color: $color-gray-342E34;
+        font-size: 1rem;
+        line-height: 20px;
+        transition: color 0.2s ease;
+        display: flex;
+        gap: 8px;
+        position: relative;
+        img {
+            position: relative;
+            top: -2px;
+        }
+        &.active,
+        &:hover {
+            font-weight: bold;
+        }
+        &.active {
+            &::before {
+                content: url('../images/icons/trangle-orange.svg');
+                position: absolute;
+                bottom: 0;
+                left: calc(50% - 0px);
+                bottom: -25px;
+            }
+        }
+    }
+    &__btn {
+        background-color: $color-purple-622F60;
+        color: $white;
+        border: none;
+        padding: 12px 40px;
+        border-radius: 208px;
+        font-weight: 600;
+        line-height: 24px;
+        width: 139px;
+        height: 48px;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+        &:hover {
+            background-color: darken($color-purple-622F60, 10%);
+        }
+    }
+}
